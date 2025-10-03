@@ -1,1 +1,2 @@
-print ("Hello world")
+print ("Hello world from UA ALEX")
+print (123)
